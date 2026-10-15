@@ -1,0 +1,15 @@
+# Entornos virtuales
+venv/
+.venv/
+env/
+
+# Archivos cacheados de Python
+__pycache__/
+*.pyc
+
+# Opcional: ignorar las fotos para que el repo sea ligero
+dataset_fotos/
+datasets/
+
+runs/
+Strawberry Harvest Detection.v2i.yolov8/
