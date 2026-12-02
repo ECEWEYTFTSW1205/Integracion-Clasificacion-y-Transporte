@@ -17,9 +17,9 @@ from pymodbus.client import ModbusTcpClient  # MiR/Modbus: temporalmente desacti
 
 AJUSTE_Z_PICK = 0.020
 
-MIR_IP = "192.168.0.20"  # MiR/Modbus: temporalmente desactivado
+MIR_IP = "192.168.XX.XX"  # MiR/Modbus: temporalmente desactivado
 PORT = 502                  # MiR/Modbus: temporalmente desactivado
-ROBOT_IP = "192.168.0.10"
+ROBOT_IP = "192.168.XX.XX"
 MODELO = "runs/detect/fresas_3clases/weights/best.pt"
 CONFIDENCE = 0.5
 RECOGER = {"grande_roja", "chica_roja"}

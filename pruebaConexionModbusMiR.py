@@ -2,7 +2,7 @@ from pymodbus.client import ModbusTcpClient
 import struct
 
 # Configura la IP del MiR en tu red
-MIR_IP = "192.168.0.20" 
+MIR_IP = "192.168.XX.XX" 
 PORT = 502
 
 def int_a_registros_modbus(valor):

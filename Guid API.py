@@ -2,8 +2,8 @@ import base64
 import hashlib
 import requests
 
-MIR_IP = "192.168.0.20"  # Usar "192.168.12.20" si estás en la red Wi-Fi del MiR
-BASE_URL = f"http://192.168.0.20/api/v2.0.0"
+MIR_IP = "192.168.XX.XX"  # Usar IP del MiR si estás en la red Wi-Fi del MiR
+BASE_URL = f"http://192.168.XX.XX/api/v2.0.0"
 
 USUARIO = "distributor"
 PASSWORD = "distributor"
