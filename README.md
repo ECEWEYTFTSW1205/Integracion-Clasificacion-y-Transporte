@@ -1,6 +1,6 @@
 # Sistemas Ciberfísicos: Clasificación y transporte — Percepción, Orquestación y Control con MiR250
 
-Repositorio del módulo de visión por computadora, extracción de coordenadas 3D, gestión de charolas y coordinación del robot móvil autónomo **MiR250** y manipulador **UR3e** para la estación de cosecha de fresas (**Fresitas Clasistas**), desarrollado en el **Tecnológico de Monterrey (Campus Querétaro)** — 7.º semestre de Ingeniería en Sistemas Ciberfísicos y Mecatrónica.
+Repositorio del módulo de visión por computadora, extracción de coordenadas 3D, gestión de charolas y coordinación del robot móvil autónomo **MiR250** y manipulador **UR3e** para la estación de cosecha de fresas (**Fresitas Clasistas**), desarrollado en el **Tecnológico de Monterrey (Campus Querétaro)** — Concentración en Sistemas Ciberfísicos y Mecatrónica.
 
 ---
 
