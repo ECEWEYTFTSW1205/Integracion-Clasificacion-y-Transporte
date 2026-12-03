@@ -3,13 +3,21 @@ venv/
 .venv/
 env/
 
+# Configuración local sensible
+.env
+
 # Archivos cacheados de Python
 __pycache__/
 *.pyc
+*.pyo
+*.pyd
 
-# Opcional: ignorar las fotos para que el repo sea ligero
+# Paquetes comprimidos y pesos grandes
+*.zip
+*.pt
+
+# Datasets y salidas de entrenamiento
 dataset_fotos/
 datasets/
-
 runs/
 Strawberry Harvest Detection.v2i.yolov8/

@@ -1,4 +1,10 @@
 ultralytics
-pyrealsense2
 opencv-python
 numpy
+scipy
+paho-mqtt
+requests
+pymodbus
+python-dotenv
+ur-rtde
+pyrealsense2
