@@ -85,6 +85,6 @@ El programa principal (`integracionVisionCosechaTransporte.py`) coordina la celd
 
 ## Autoría y contexto académico
 
-* **Autor:** Erick Cabrera Escamilla (`ECEWEYTFTSW1205`)
+* **Autores:** Equipo de clasificación y transporte
 * **Institución:** Tecnológico de Monterrey — Campus Querétaro
-* **Programa:** Ingeniería en Sistemas Ciberfísicos y Mecatrónica (7.º semestre)
+* **Programa:** Concentración en Sistemas Ciberfísicos 
