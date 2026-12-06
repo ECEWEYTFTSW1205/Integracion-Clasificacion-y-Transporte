@@ -59,4 +59,62 @@ Módulo que decide **dónde** colocar cada fresa y ejecuta el depósito. El prog
 * `poses_hueco()`: devuelve las poses finales (medición de cámara + calibración + ajuste fino).
 
 **Gripper**
-* `controlar_electrovalvula("OPEN" |
+* `controlar_electrovalvula("OPEN" | "CLOSE")`: publica el comando por MQTT y espera la confirmación del ESP32 (tiempo máximo de 40 s). Ignora los mensajes retenidos.
+
+**Depósito**
+* `colocar_en_hueco()`: se mueve arriba del hueco, baja, abre el *gripper*, sube, vuelve al punto de origen y marca el hueco como ocupado.
+
+**Validación**
+* `validar_configuracion()`: revisa las poses y la calibración antes de mover el robot.
+
+---
+
+## Requisitos e instalación
+
+1. Crea y activa un entorno virtual de Python (se recomienda Python 3.11):
+   ```bash
+   python -m venv .venv
+   .venv\Scripts\Activate.ps1
+   ```
+2. Instala las dependencias:
+   ```bash
+   pip install -r requirements.txt
+   ```
+   Asegúrate de tener instalados `ur-rtde` (`rtde_control`, `rtde_receive`) y `pyrealsense2` compatibles con tu sistema operativo y versión de Python.
+
+---
+
+## Uso y ejecución
+
+* **Verificar cámara RealSense:**
+  ```bash
+  python test_camera.py
+  python prototipo_realsense.py
+  ```
+* **Probar detección y coordenadas 3D:**
+  ```bash
+  python coordenadas3D.py
+  ```
+* **Calibrar charolas (genera `calibracion_charola.json`):**
+  ```bash
+  python integracionVisionCosechaTransporte.py --calibrar
+  ```
+* **Ejecutar el ciclo completo de cosecha:**
+  ```bash
+  python integracionVisionCosechaTransporte.py
+  ```
+
+---
+
+## Notas de configuración y seguridad
+
+* **Direcciones IP y credenciales:** Antes de ejecutar en campo o laboratorio, verifica las direcciones IP del MiR250, del controlador UR3e y de los *brokers* MQTT, así como los GUIDs de misión, evitando subir credenciales o direcciones sensibles en archivos de configuración locales (`.env`).
+* **Archivos de pesos y *datasets*:** El código espera los pesos entrenados de YOLO en las rutas configuradas (por ejemplo `runs/detect/fresas_3clases/weights/best.pt` en el script principal y `runs/detect/fresas_prueba-9/weights/best.pt` en los prototipos de visión). Al estar excluidos en `.gitignore`, deben colocarse en el entorno local de ejecución.
+
+---
+
+## Autoría y contexto académico
+
+* **Autores:** Equipo de clasificación y transporte
+* **Institución:** Tecnológico de Monterrey — Campus Querétaro
+* **Programa:** Concentración en Sistemas Ciberfísicos
