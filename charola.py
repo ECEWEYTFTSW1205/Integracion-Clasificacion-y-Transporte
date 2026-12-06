@@ -130,7 +130,7 @@ def guardar_calibracion(calib, ruta=ARCHIVO_CALIBRACION):
 # 3. COMUNICACION MQTT CON EL GRIPPER
 # ============================================================
 
-MQTT_BROKER = "10.25.98.243"
+MQTT_BROKER = "10.XX.XX.XX"
 MQTT_PORT = 1883
 
 MQTT_TOPIC_COMANDO = "robot/gripper/comando"
